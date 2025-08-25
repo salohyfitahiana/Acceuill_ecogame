@@ -1,0 +1,110 @@
+/* Reset et base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #e6f0d5; /* vert pâle */
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4CAF50; /* vert foncé */
+  color: white;
+  padding: 10px 20px;
+}
+
+.back-button, .menu-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.title {
+  font-size: 18px;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.slogan {
+  font-size: 16px;
+  color: #444;
+  margin: 10px 0 20px;
+}
+
+.mascotte {
+  width: 140px;
+  margin-bottom: 30px;
+}
+
+.start-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.start-button:hover {
+  background-color: #45a049;
+}
+
+/* Footer */
+.footer-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #4CAF50;
+  padding: 10px;
+}
+
+.footer-icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+/* Animation mascotte : flottement vers le haut et le bas */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.mascotte {
+  animation: float 2.5s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+/* Animation bouton : effet au clic */
+.start-button:active {
+  transform: scale(0.95);
+}
